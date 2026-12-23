@@ -32,7 +32,7 @@ HTML e CSS (semântica, flexbox e efeitos de hover/transição).
 ## Estrutura do projeto
 
 ```
-netflix-profiles-p1/
+netflix-profiles-clone/
 ├── assets/
 │   ├── posters/        # Pôsteres fictícios usados no catálogo
 │   ├── banner.png       # Banner em destaque da home
@@ -49,8 +49,8 @@ netflix-profiles-p1/
 Não há dependências ou processo de build.
 
 ```bash
-git clone https://github.com/plfrancisco/netflix-profiles-p1.git
-cd netflix-profiles-p1
+git clone https://github.com/plfrancisco/netflix-profiles-clone.git
+cd netflix-profiles-clone
 ```
 
 Abra `index.html` no navegador (duplo clique, ou extensão **Live Server**
